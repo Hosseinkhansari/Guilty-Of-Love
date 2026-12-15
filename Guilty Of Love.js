@@ -64,8 +64,8 @@ let createAnswer = function(){
     if (counter == 6){ 
         vaziyatP.innerHTML = `سوال 7 از 10`
         questionP.innerHTML = "اخیرا در ویسی گفتید که (همدل) فردی هستید. منظورتان از همدل بودن چه بود؟"
-        answer1.innerHTML = "عاشق شدم و هوش از سرم رفته."
-        answer2.innerHTML = "چنین چیزی نگفتم (پیام سازنده2: کص نگو بالایی رو بزن.)"
+        answer1.innerHTML = "عاشق شدم و هوش از سرم پریده."
+        answer2.innerHTML = "چنین چیزی نگفتم. (پیام سازنده2: کص نگو بالایی رو بزن.)"
     }
     if (counter == 7){ 
         vaziyatP.innerHTML = `سوال 8 از 10`
@@ -87,7 +87,7 @@ let createAnswer = function(){
         questionP2.innerHTML = "آیا اعتراف می کنید که عشق کورتان کرده؟"
         finalBtn1.innerHTML = "بله کصخل شدم."
         finalBtn2.innerHTML = "هنوز مطمن نیستم."
-        finalBtn3.innerHTML = "خیر تماما رد میکنم. (تماما کص میگم)"
+        finalBtn3.innerHTML = "خیر تماما رد میکنم. (تماما کص میگم.)"
     }
 
     counter++
@@ -102,7 +102,7 @@ finalBtn1.addEventListener("click", () => {
     verdict.classList.add("ghabol")
     hokm1.innerHTML = "مجرم اعتراف کرد!!!"
     finalImg.setAttribute("src", "images/ghabol1.jpg")
-    hokm2.innerHTML = "جناب آقای صدرا پورکلهر بابت این اعتراف فرخنده به شما تبریک می گوییم. ایشالا جمعه های بیشتری را با ایشون تجربه کرده و شنبه ای در کار نباشد. منتظر شیرینی های شما هستیم."
+    hokm2.innerHTML = "جناب آقای صدرا پورکلهر، بابت این اعتراف فرخنده به شما تبریک می گوییم. ایشالا جمعه های بیشتری را با ایشون تجربه کرده و شنبه ای در کار نباشد. منتظر شیرینی های شما هستیم."
 })
 
 
@@ -111,7 +111,7 @@ finalBtn2.addEventListener("click", () => {
     verdict.classList.add("5050")
     hokm1.innerHTML = "مجرم دو دل است!!"
     finalImg.setAttribute("src", "images/panjah panjah1.jpg")
-    hokm2.innerHTML = "جناب آقای صدراپورکلهر از آنجایی که همچنان خایه اعتراف کردن را ندارید باید گول زدن خود را کمتر و به حرف بزرگتر ها (بنده) گوش کنید."
+    hokm2.innerHTML = "جناب آقای صدرا پورکلهر، از آنجایی که همچنان خایه اعتراف کردن را ندارید باید گول زدن خود را کمتر و به حرف بزرگتر ها (بنده) گوش کنید."
 })
 
 
@@ -120,5 +120,5 @@ finalBtn3.addEventListener("click", () => {
     verdict.classList.add("rad")
     hokm1.innerHTML = "مجرم دنبال کیر است!"
     finalImg.setAttribute("src", "images/rad2.jpg")
-    hokm2.innerHTML = "جناب آقای صدرا پورکلهر شما دنبال کیر هستید. منتظر کیر بنده درون خود در سریعترین زمان ممکن باشید."
+    hokm2.innerHTML = "جناب آقای صدرا پورکلهر، شما دنبال کیر هستید. منتظر کیر بنده درون خود در سریع ترین زمان ممکن باشید."
 })
